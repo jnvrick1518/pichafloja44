@@ -16,19 +16,45 @@
     <hr>
     <main>
         <h2>Walfas (creador de personajes)</h2>
-        <div id="ruffle-container"></div>
+        <div id="ruffle-container1" class="cac"></div>
         <script src="https://unpkg.com/@ruffle-rs/ruffle"></script>
         <script>
             window.RufflePlayer = window.RufflePlayer || {};
             window.addEventListener("load", (event) => {
                 const ruffle = window.RufflePlayer.newest();
                 const player = ruffle.createPlayer();
-                const container = document.getElementById("ruffle-container");
+                const container = document.getElementById("ruffle-container1");
                 container.appendChild(player);
                 player.load("../media/create.swf");
             });
         </script>
-        <a href="../void/" style="color: #00000000;">?</a>
+        <h2>Buscaminas</h2>
+        <div id="ruffle-container2" class="cac"></div>
+        <script src="https://unpkg.com/@ruffle-rs/ruffle"></script>
+        <script>
+            window.RufflePlayer = window.RufflePlayer || {};
+            window.addEventListener("load", (event) => {
+                const ruffle = window.RufflePlayer.newest();
+                const player = ruffle.createPlayer();
+                const container = document.getElementById("ruffle-container2");
+                container.appendChild(player);
+                player.load("../media/minesweeper.swf");
+            });
+        </script>
+        <h2>Unfair Mario</h2>
+        <div id="ruffle-container3" class="cac"></div>
+        <script src="https://unpkg.com/@ruffle-rs/ruffle"></script>
+        <script>
+            window.RufflePlayer = window.RufflePlayer || {};
+            window.addEventListener("load", (event) => {
+                const ruffle = window.RufflePlayer.newest();
+                const player = ruffle.createPlayer();
+                const container = document.getElementById("ruffle-container3");
+                container.appendChild(player);
+                player.load("../media/unfair-mario.swf");
+            });
+        </script>
+        <a href="../void/" style="color: #00000000; text-decoration: none;">?</a>
     </main>
 </body>
 </html>
