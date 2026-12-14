@@ -7,18 +7,24 @@
     <style>
         body{
             background-color: #000000;
+            color: #fff;
+            margin: 0;
         }
         .cont{
             display: flex;
+            flex-direction: column;
             justify-content: center;
             align-items: center;
             height: 100vh;
         }
+        audio{
+            filter: invert();
+        }
     </style>
 </head>
 <body>
-    <div class="cont">
-        <audio src="../media/untitled.mp3" controls loop></audio>
+    <div class="cont" id="d">
     </div>
+    <script src="m.js"></script>
 </body>
 </html>
